@@ -63,9 +63,8 @@ Each test updates the previous one in place and keeps your messages.
 |---|---|
 | `NOTORYX-PRO-0.41.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
 | `NOTORYX-PRO-0.41.0-android.apk` | Any Android device (larger) |
-| `NOTORYX-PRO-macOS.zip` in [test 38](../../releases/tag/v0.38.0-test.38) | Mac (Intel and Apple silicon), macOS 12 or later |
-
-New Mac and Windows builds aren't on GitLab yet.
+| `NOTORYX-PRO-0.41.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later |
+| `NOTORYX-PRO-0.41.0-windows-x64.zip` | Windows 10 or 11, 64-bit |
 
 - **Android:** open the APK on the phone and allow installs from your browser or file manager when asked. Signed with the NOTORYX PRO key, certificate SHA-256 `7419F685D2FBFDF533C2EE32034477531E3A414D8574320B079FC913183AFA70`.
 - **Mac:** not notarized. Unzip, then right-click **NOTORYX PRO** → **Open** the first time.
