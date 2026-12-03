@@ -25,7 +25,7 @@ Screenshots from demo mode (pretend radios, made-up names and places) in the def
 
 ## Status: test 41 out (3 December 2026)
 
-**[0.41.0 test 41](../../releases/tag/v0.41.0-test.41)** (build 46) adds an opt-in **Share network stats** switch on the Privacy page (menu > Privacy). It is off until you turn it on, and then sends summaries for each mesh to the NOTORYX network stats. Test 41 is the first build published here on GitLab, and it is Android only for now. Not yet installed or tried on radios.
+**[0.41.0 test 41](../../releases/tag/v0.41.0-test.41)** (build 46) adds an opt-in **Share network stats** switch on the Privacy page (menu > Privacy). It is off until you turn it on, and then sends summaries for each mesh to the NOTORYX network stats. Test 41 is the first build published here on GitLab, for Android, Mac and Windows. Not yet installed or tried on radios.
 
 Test 40 (build 45) came out before the move to GitLab and everything in it is in test 41. It was a large update: **canned messages** in every message box, a rebuilt **unified inbox** with unread count, a **CLI terminal** for MeshCore radios, **signal bars** on nodes and the map, **battery %** on nodes, a **reachability label** so you can see at a glance whether a node can be reached, a **hop count badge**, **relay attribution** (which repeater last carried your message), **who relays me** (which repeaters repeat your traffic), **relay paths toggle**, a **firmware update sheet** (links and version comparison), **scan a contact QR** to add a node, **telemetry subscribe** (request sensors and repeater stats on connect), **bulk-clear** conversations, **cancel send** while a message is still retrying, and region and frequency in the radio list row. Not yet installed or tried on radios.
 
@@ -63,14 +63,13 @@ Each test updates the previous one in place and keeps your messages.
 |---|---|
 | `NOTORYX-PRO-0.41.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
 | `NOTORYX-PRO-0.41.0-android.apk` | Any Android device (larger) |
-| `NOTORYX-PRO-macOS.zip` in [test 38](../../releases/tag/v0.38.0-test.38) | Mac (Intel and Apple silicon), macOS 12 or later |
-
-New Mac and Windows builds aren't on GitLab yet.
+| `NOTORYX-PRO-0.41.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later |
+| `NOTORYX-PRO-0.41.0-windows-x64.zip` | Windows 10 or 11, 64-bit |
 
 - **Android:** open the APK on the phone and allow installs from your browser or file manager when asked. Signed with the NOTORYX PRO key, certificate SHA-256 `7419F685D2FBFDF533C2EE32034477531E3A414D8574320B079FC913183AFA70`.
 - **Mac:** not notarized. Unzip, then right-click **NOTORYX PRO** → **Open** the first time.
 - **Windows:** not code-signed. Unzip and run `notoryx_pro.exe`; if SmartScreen warns, choose **More info** → **Run anyway**.
-- Each Android release has `SHA256SUMS-android.txt` to check the files.
+- Each platform has its own checksum file: `SHA256SUMS-android.txt`, `SHA256SUMS-macos.txt` and `SHA256SUMS-windows.txt`.
 
 ## Progress
 
