@@ -23,9 +23,11 @@ Connect a MeshCore companion and a Meshtastic node at the same time, and chat, m
 
 Screenshots from demo mode (pretend radios, made-up names and places) in the default **BLACKOUT** look.
 
-## Status: test 40 out (28 November 2026)
+## Status: test 41 out (3 December 2026)
 
-**[0.40.0 test 40](../../releases/tag/v0.40.0-test.40)** (build 45) is a large update: **canned messages** in every message box, a rebuilt **unified inbox** with unread count, a **CLI terminal** for MeshCore radios, **signal bars** on nodes and the map, **battery %** on nodes, a **reachability label** so you can see at a glance whether a node can be reached, a **hop count badge**, **relay attribution** (which repeater last carried your message), **who relays me** (which repeaters repeat your traffic), **relay paths toggle**, a **firmware update sheet** (links and version comparison), **scan a contact QR** to add a node, **telemetry subscribe** (request sensors and repeater stats on connect), **bulk-clear** conversations, **cancel send** while a message is still retrying, and region and frequency in the radio list row. Not yet installed or tried on radios.
+**[0.41.0 test 41](../../releases/tag/v0.41.0-test.41)** (build 46) adds an opt-in **Share network stats** switch on the Privacy page (menu > Privacy). It is off until you turn it on, and then sends summaries for each mesh to the NOTORYX network stats. Test 41 is the first build published here on GitLab, and it is Android only for now. Not yet installed or tried on radios.
+
+Test 40 (build 45) came out before the move to GitLab and everything in it is in test 41. It was a large update: **canned messages** in every message box, a rebuilt **unified inbox** with unread count, a **CLI terminal** for MeshCore radios, **signal bars** on nodes and the map, **battery %** on nodes, a **reachability label** so you can see at a glance whether a node can be reached, a **hop count badge**, **relay attribution** (which repeater last carried your message), **who relays me** (which repeaters repeat your traffic), **relay paths toggle**, a **firmware update sheet** (links and version comparison), **scan a contact QR** to add a node, **telemetry subscribe** (request sensors and repeater stats on connect), **bulk-clear** conversations, **cancel send** while a message is still retrying, and region and frequency in the radio list row. Not yet installed or tried on radios.
 
 [Test 38](../../releases/tag/v0.38.0-test.38) (build 43) clears copied SARNEG text exactly one minute after you copy it, if your phone allows exact alarms for PRO. **SARNEG → Options** shows whether it does, and a tap opens the Android page to allow it. Checked on a phone both ways with the app killed: with exact alarms allowed the text was gone right after the minute, and without them it was gone within two minutes.
 
@@ -59,15 +61,16 @@ Each test updates the previous one in place and keeps your messages.
 
 | File | For |
 |---|---|
-| `NOTORYX-PRO-0.38.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
-| `NOTORYX-PRO-0.38.0-android.apk` | Any Android device (larger) |
-| `NOTORYX-PRO-0.38.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later |
-| `NOTORYX-PRO-0.38.0-windows-x64.zip` | Windows 10 and 11, 64-bit (never run on a real PC yet) |
+| `NOTORYX-PRO-0.41.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
+| `NOTORYX-PRO-0.41.0-android.apk` | Any Android device (larger) |
+| `NOTORYX-PRO-macOS.zip` in [test 38](../../releases/tag/v0.38.0-test.38) | Mac (Intel and Apple silicon), macOS 12 or later |
+
+New Mac and Windows builds aren't on GitLab yet.
 
 - **Android:** open the APK on the phone and allow installs from your browser or file manager when asked. Signed with the NOTORYX PRO key, certificate SHA-256 `7419F685D2FBFDF533C2EE32034477531E3A414D8574320B079FC913183AFA70`.
 - **Mac:** not notarized. Unzip, then right-click **NOTORYX PRO** → **Open** the first time.
 - **Windows:** not code-signed. Unzip and run `notoryx_pro.exe`; if SmartScreen warns, choose **More info** → **Run anyway**.
-- Each release has `SHA256SUMS.txt` to check the files.
+- Each Android release has `SHA256SUMS-android.txt` to check the files.
 
 ## Progress
 
@@ -124,6 +127,9 @@ Each test updates the previous one in place and keeps your messages.
 | 18 languages and more SARNEG options (zone in clear, no marker, expiry, SARDOT, number of the day) | Done (test 35) |
 | Privacy page, look-alike name warning, support report, SARNEG clipboard fix, MeshCore fixes | Done (test 36, Privacy page, support report and clipboard fix checked on a phone) |
 | SARNEG clipboard cleared even when the phone closes the app | Done (test 37, checked on a phone with the app killed) |
+| SARNEG clipboard cleared after exactly one minute when exact alarms are allowed | Done (test 38, checked on a phone both ways) |
+| Canned messages, unified inbox, CLI terminal, signal bars, relay attribution and more | Done (test 40, untested on hardware) |
+| Opt-in network stats sharing | Done (test 41, untested on hardware) |
 | iPhone build, Google Play, App Store | Not started (needs Apple and Play developer accounts) |
 
 ## Installs alongside other NOTORYX apps
