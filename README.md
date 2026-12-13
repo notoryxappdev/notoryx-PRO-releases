@@ -23,7 +23,9 @@ Connect a MeshCore companion and a Meshtastic node at the same time, and chat, m
 
 Screenshots from demo mode (pretend radios, made-up names and places) in the default **BLACKOUT** look.
 
-## Status: test 42 out (3 December 2026)
+## Status: test 44 out (13 December 2026)
+
+**[0.44.0 test 44](../../releases/tag/v0.44.0-test.44)** (build 49) adds **message retry settings** (how many times a direct message is tried along its route and then by flood), **saved drafts**, **Wi-Fi radios that reconnect when the app opens**, **Clear all chats** and a copy button on a message's path. It also fixes the Radios tab showing a US radio as "Canada". It includes everything from test 43, which was not published on its own. For Android only; the newest Mac and Windows builds are test 42. Not yet tried on radios.
 
 **[0.42.0 test 42](../../releases/tag/v0.42.0-test.42)** (build 47) adds **Mesh health**: a new screen, opened from the heart icon on the Nodes tab, that gives your mesh a score out of 100, lists the reasons behind it (messages confirmed, nodes heard, repeaters in range, noise, channel load, low batteries, quiet favourites) and says what to do about each. It is worked out on your device and nothing is sent. The Route screen also gets **Copy route** and **Copy reverse route**. For Android, Mac and Windows. Not yet tried on radios.
 
@@ -63,10 +65,10 @@ Each test updates the previous one in place and keeps your messages.
 
 | File | For |
 |---|---|
-| `NOTORYX-PRO-0.42.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
-| `NOTORYX-PRO-0.42.0-android.apk` | Any Android device (larger) |
-| `NOTORYX-PRO-0.42.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later |
-| `NOTORYX-PRO-0.42.0-windows-x64.zip` | Windows 10 or 11, 64-bit |
+| `NOTORYX-PRO-0.44.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
+| `NOTORYX-PRO-0.44.0-android.apk` | Any Android device (larger) |
+| `NOTORYX-PRO-0.42.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later. From test 42 |
+| `NOTORYX-PRO-0.42.0-windows-x64.zip` | Windows 10 or 11, 64-bit. From test 42 |
 
 - **Android:** open the APK on the phone and allow installs from your browser or file manager when asked. Signed with the NOTORYX PRO key, certificate SHA-256 `7419F685D2FBFDF533C2EE32034477531E3A414D8574320B079FC913183AFA70`.
 - **Mac:** not notarized. Unzip, then right-click **NOTORYX PRO** → **Open** the first time.
@@ -132,6 +134,7 @@ Each test updates the previous one in place and keeps your messages.
 | Canned messages, unified inbox, CLI terminal, signal bars, relay attribution and more | Done (test 40, untested on hardware) |
 | Opt-in network stats sharing | Done (test 41, untested on hardware) |
 | Mesh health score, copy route and reverse route | Done (test 42, untested on hardware) |
+| Message retry settings, saved drafts, Wi-Fi reconnect on start, clear all chats | Done (test 44, untested on hardware) |
 | iPhone build, Google Play, App Store | Not started (needs Apple and Play developer accounts) |
 
 ## Installs alongside other NOTORYX apps
