@@ -23,7 +23,9 @@ Connect a MeshCore companion and a Meshtastic node at the same time, and chat, m
 
 Screenshots from demo mode (pretend radios, made-up names and places) in the default **BLACKOUT** look.
 
-## Status: test 44 out (13 December 2026)
+## Status: test 45 out (15 December 2026)
+
+**[0.45.0 test 45](../../releases/tag/v0.45.0-test.45)** (build 50) is a fixes release with no new features. Setting flood tries to 0 no longer wipes a contact's saved route, saved Wi-Fi radios respect the four radio limit at start, a sent message can't come back as a draft, "Clear read" removes the drafts of the chats it deletes, and the Mesh health score counts nodes and repeaters correctly. For Android only; the newest Mac and Windows builds are test 42. Not yet tried on radios.
 
 **[0.44.0 test 44](../../releases/tag/v0.44.0-test.44)** (build 49) adds **message retry settings** (how many times a direct message is tried along its route and then by flood), **saved drafts**, **Wi-Fi radios that reconnect when the app opens**, **Clear all chats** and a copy button on a message's path. It also fixes the Radios tab showing a US radio as "Canada". It includes everything from test 43, which was not published on its own. For Android only; the newest Mac and Windows builds are test 42. Not yet tried on radios.
 
@@ -65,8 +67,8 @@ Each test updates the previous one in place and keeps your messages.
 
 | File | For |
 |---|---|
-| `NOTORYX-PRO-0.44.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
-| `NOTORYX-PRO-0.44.0-android.apk` | Any Android device (larger) |
+| `NOTORYX-PRO-0.45.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
+| `NOTORYX-PRO-0.45.0-android.apk` | Any Android device (larger) |
 | `NOTORYX-PRO-0.42.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later. From test 42 |
 | `NOTORYX-PRO-0.42.0-windows-x64.zip` | Windows 10 or 11, 64-bit. From test 42 |
 
@@ -135,6 +137,7 @@ Each test updates the previous one in place and keeps your messages.
 | Opt-in network stats sharing | Done (test 41, untested on hardware) |
 | Mesh health score, copy route and reverse route | Done (test 42, untested on hardware) |
 | Message retry settings, saved drafts, Wi-Fi reconnect on start, clear all chats | Done (test 44, untested on hardware) |
+| Fixes for retries, drafts, Wi-Fi reconnect and Mesh health | Done (test 45, untested on hardware) |
 | iPhone build, Google Play, App Store | Not started (needs Apple and Play developer accounts) |
 
 ## Installs alongside other NOTORYX apps
