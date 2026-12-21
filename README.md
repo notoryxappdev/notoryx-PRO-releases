@@ -23,9 +23,15 @@ Connect a MeshCore companion and a Meshtastic node at the same time, and chat, m
 
 Screenshots from demo mode (pretend radios, made-up names and places) in the default **BLACKOUT** look.
 
-## Status: test 41 out (28 November 2026)
+## Status: test 47 out (20 December 2026)
 
-**[0.41.0 test 41](../../releases/tag/v0.41.0-test.41)** (build 46) adds **Share network stats** (menu → Privacy), a switch that is **off by default**. While it is on, the app adds up what your connected radios hear and every 5 minutes sends a small summary for the live network numbers on meshmayhem.org: how many packets, the best signal, the most hops and short scrambled node IDs, with MeshCore and Meshtastic counted apart. Never messages, names, keys or locations, and your own radios are left out; the site sees your IP address. While it is off nothing is counted or sent. Not yet installed or tried on radios.
+**[0.47.0 test 47](../../releases/tag/v0.47.0-test.47)** (build 52, Android only) fixes the duress PIN, the wrong PIN limits and how a distress beacon recognises an answer. It also clears a copied identity key from the clipboard after a minute and keeps app data out of phone transfers. If you use a duress PIN, update to this build. Not tried on radios yet.
+
+[Test 46](../../releases/tag/v0.46.0-test.46) (build 51, Android only) added the safety features: a distress beacon that repeats until someone acknowledges it, one tap check-ins, overdue alerts for trip contacts, and an app PIN with an optional duress PIN. They have never been tried on real radios, so do not depend on them in a real emergency yet.
+
+[Test 45](../../releases/tag/v0.45.0-test.45), [test 44](../../releases/tag/v0.44.0-test.44) and [test 42](../../releases/tag/v0.42.0-test.42) are described on their release pages. Test 42 is the newest build for Mac and Windows.
+
+[Test 41](../../releases/tag/v0.41.0-test.41) (build 46) adds **Share network stats** (menu → Privacy), a switch that is **off by default**. While it is on, the app adds up what your connected radios hear and every 5 minutes sends a small summary for the live network numbers on meshmayhem.org: how many packets, the best signal, the most hops and short scrambled node IDs, with MeshCore and Meshtastic counted apart. Never messages, names, keys or locations, and your own radios are left out; the site sees your IP address. While it is off nothing is counted or sent. Not yet installed or tried on radios.
 
 [Test 40](../../releases/tag/v0.40.0-test.40) (build 45) is a large update: **canned messages** in every message box, a rebuilt **unified inbox** with unread count, a **CLI terminal** for MeshCore radios, **signal bars** on nodes and the map, **battery %** on nodes, a **reachability label** so you can see at a glance whether a node can be reached, a **hop count badge**, **relay attribution** (which repeater last carried your message), **who relays me** (which repeaters repeat your traffic), **relay paths toggle**, a **firmware update sheet** (links and version comparison), **scan a contact QR** to add a node, **telemetry subscribe** (request sensors and repeater stats on connect), **bulk-clear** conversations, **cancel send** while a message is still retrying, and region and frequency in the radio list row. Not yet installed or tried on radios.
 
@@ -61,15 +67,15 @@ Each test updates the previous one in place and keeps your messages.
 
 | File | For |
 |---|---|
-| `NOTORYX-PRO-0.38.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
-| `NOTORYX-PRO-0.38.0-android.apk` | Any Android device (larger) |
-| `NOTORYX-PRO-0.38.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later |
-| `NOTORYX-PRO-0.38.0-windows-x64.zip` | Windows 10 and 11, 64-bit (never run on a real PC yet) |
+| `NOTORYX-PRO-0.47.0-android-arm64.apk` | Most Android phones (64-bit ARM) |
+| `NOTORYX-PRO-0.47.0-android.apk` | Any Android device (larger) |
+| `NOTORYX-PRO-0.42.0-macos.zip` | Mac (Intel and Apple silicon), macOS 12 or later. From [test 42](../../releases/tag/v0.42.0-test.42) |
+| `NOTORYX-PRO-0.42.0-windows-x64.zip` | Windows 10 and 11, 64-bit (never run on a real PC yet). From [test 42](../../releases/tag/v0.42.0-test.42) |
 
 - **Android:** open the APK on the phone and allow installs from your browser or file manager when asked. Signed with the NOTORYX PRO key, certificate SHA-256 `7419F685D2FBFDF533C2EE32034477531E3A414D8574320B079FC913183AFA70`.
 - **Mac:** not notarized. Unzip, then right-click **NOTORYX PRO** → **Open** the first time.
 - **Windows:** not code-signed. Unzip and run `notoryx_pro.exe`; if SmartScreen warns, choose **More info** → **Run anyway**.
-- Each release has `SHA256SUMS.txt` to check the files.
+- Each release has a `SHA256SUMS` file to check the files.
 
 ## Progress
 
